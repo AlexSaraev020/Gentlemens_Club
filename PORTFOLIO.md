@@ -1,6 +1,6 @@
 ---
 name: Gentlemen's Club
-subtitle: A traditional London barbershop as a single HTML file — a pinned lookbook, a six-movement ritual, a booking form that sends nothing
+subtitle: One HTML file — a lookbook pinned to vertical scroll, six timed movements, a booking form that sends nothing
 description: A concept site for a traditional barbershop at number 205: a lookbook that scrolls sideways while the page scrolls down, a menu that expands in place, a booking form that validates honestly, all built in one file with no framework and no build step.
 category: Concept site
 stack:
